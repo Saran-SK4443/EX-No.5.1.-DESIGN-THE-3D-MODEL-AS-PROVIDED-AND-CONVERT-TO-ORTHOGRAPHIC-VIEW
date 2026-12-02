@@ -1,5 +1,5 @@
 # EX No.5.1.DESIGN THE 3D MODEL AS PROVIDED AND CONVERT TO ORTHOGRAPHIC VIEW
-## DATE:
+## DATE:01/12/26
 
 ## AIM: 
 To create orthographic view of given 3D model
@@ -11,32 +11,28 @@ To create orthographic view of given 3D model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
+1. Open Autodesk Fusion 360, create a new design and set the units to millimetres (mm).
 
-### STEP-1:
-Open Fusion 360 and select file and click new file
+2. Create the base plate with an overall length of 176 mm and sketch the required elongated rounded profile.
 
-### STEP-2:
-Select sketch option and choose create sketch
+3. Extrude the base plate to the required thickness and apply a corner fillet of R2 mm.
 
-### STEP-3: 
-1. Create the sketch using circle, line, trim operations as shown in figure
-2. Apply finish sketch 
+4. Create the central cylindrical boss using concentric circles of Ø40 mm and Ø20 mm to form the outer wall and inner opening.
 
-### STEP-4:
- Use the extrude option to convert the 2D to 3D.
+5. Extrude the cylindrical boss vertically to form the hollow central mounting section.
 
-### STEP-5:
-Switch to drawing mode from design mode 
-          
-### STEP-6:
-1. Select the base view and position the model to project from base view 
-2. Select the projected view to generate orthographic projections
+6. Create the upper supporting body with an overall height of 65 mm and connect it to the base plate.
 
-## INPUT
-![image](https://user-images.githubusercontent.com/113594316/199408705-ed302b2a-90c3-41c0-9cc4-791a93366e2a.png)
+7. Add the inclined supporting ribs on both sides of the central boss to provide additional strength and stability.
 
-## OUTPUT
+8. Create the mounting holes of Ø10 mm at the required positions on the base plate and supporting sections.
 
+9. Add the remaining mounting features and apply a fillet of R2 mm to the required edges. Check the overall alignment and dimensions.
+
+10. Join all the features, complete the model and save the design. Generate the front, top, side and isometric views using the Drawing workspace.
+
+<img width="907" height="620" alt="5 1 sktech" src="https://github.com/user-attachments/assets/e754323f-210d-429b-aa35-398dc44b0bef" />
+<img width="1018" height="717" alt="5 1 a3" src="https://github.com/user-attachments/assets/834eab79-9558-4e67-ad3f-47af6fccc862" />
 
 ## RESULT:
 Thus, the given 3D model is converted into orthographic view.
